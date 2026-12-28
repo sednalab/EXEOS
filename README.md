@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** forked from [neayoughi/EXEOS](https://github.com/neayoughi/EXEOS) on December 28, 2026, at 18:45:52 EST (23:45:52 UTC), at commit [`7482ef2`](https://github.com/neayoughi/EXEOS/commit/7482ef28adad).
+>
+> **Paper:** Negin Ayoughi, David Dewar, Shiva Nejati, Mehrdad Sabetzadeh. "DSL or Code? Evaluating the Quality of LLM-Generated Algebraic Specifications: A Case Study in Optimization at Kinaxis". IEEE/ACM International Conference on Software Engineering, Software Engineering in Practice Track (ICSE-SEIP 2026): 362–373.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18023598.svg)](https://doi.org/10.5281/zenodo.18023598)
 
 <img src="images/logo.png" alt="EXEOS Logo" width="130" align="left" />
